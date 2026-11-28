@@ -1,0 +1,8 @@
+# Never upload these to Vercel
+node_modules
+dist
+.vercel
+# Private resume (contains phone number) must never be deployed
+*_Private.*
+*_Private/
+resume-private/

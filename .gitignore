@@ -1,0 +1,22 @@
+node_modules/
+dist/
+coverage/
+qa-screenshots/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Private resume (contains phone number) must never be committed
+*_Private.*
+*_Private/
+resume-private/
+
+.vercel
+
+# Internal resume source and review notes
+docs/RESUME_CONTENT.md
